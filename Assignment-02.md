@@ -1,21 +1,27 @@
 1.피벗테이블 작성
-(https://user-images.githubusercontent.com/112862206/189908989-e804cec6-7698-49e3-81bf-0126b7c7e15a.png)
+![1](https://user-images.githubusercontent.com/112862206/189909429-a1da1bd5-dc0f-4177-a2e9-e151a4c3e499.png)
+
 
 2. 지도생성
-(https://user-images.githubusercontent.com/112862206/189908999-8af0a5a4-05ed-4626-b0bf-d3ccc4052de9.png)
+![2](https://user-images.githubusercontent.com/112862206/189909435-7790d860-bef0-4ec4-b0ca-9daeef620934.png)
+
 
 3. 런던 bourough 생성
-(https://user-images.githubusercontent.com/112862206/189908728-e30d8def-154a-4bb9-833c-22ce44d1c47f.png)
-(https://user-images.githubusercontent.com/112862206/189908796-a7b559f8-0d0f-49dd-9889-c79d297c5d67.png)
+![3](https://user-images.githubusercontent.com/112862206/189909448-952a731d-8e8f-4670-ae56-0bdf16fbf352.png)
+![4](https://user-images.githubusercontent.com/112862206/189909464-b8545a2a-2bc0-4c84-8657-94ac45c8560e.png)
+
 
 4. 결합
-(https://user-images.githubusercontent.com/112862206/189908921-409d87ab-e731-4986-870e-2f1b9d2adf95.png)
+![4-1](https://user-images.githubusercontent.com/112862206/189909474-3e641316-6aef-49f7-a965-dc7f7a41329b.png)
+
 
 5. Geopackage 생성
-(https://user-images.githubusercontent.com/112862206/189908931-a63ebe35-2e3a-41de-b1a4-bf8cd6ef3059.png)
+![4-2](https://user-images.githubusercontent.com/112862206/189909481-e5ead22b-bbf9-475d-aca4-b2fd7c90b456.png)
+
 
 6. 심볼을 이용해 색상 변환
-(https://user-images.githubusercontent.com/112862206/189908943-ac67edae-e6ff-496e-bd21-bc68653dc52c.png)
+![5](https://user-images.githubusercontent.com/112862206/189909489-f96f430e-3bc3-47bc-92c0-4624048f69e9.png)
+
 
 7. 결과물
-(https://user-images.githubusercontent.com/112862206/189908953-89ca20d7-7cb6-4453-9a67-fb9b3cb14ed4.png)
+![6](https://user-images.githubusercontent.com/112862206/189909495-095c895f-b8c4-40b6-bd16-dc2a3869e02d.png)
